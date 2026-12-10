@@ -12,7 +12,7 @@ Artificial Intelligence • Machine Learning • Data Science
 
 ## About
 
-I am a final year Computer Science student at McPherson University focused on Artificial Intelligence, Machine Learning, and Data Science. I build intelligent systems that solve real-world problems across healthcare, agriculture, finance, and emerging markets.
+I am a Computer Science graduate from McPherson University specializing in Artificial Intelligence, Machine Learning, and Data Science. I build intelligent systems that solve real-world problems across healthcare, agriculture, finance, and emerging markets.
 
 I have industry experience in both networking and software development. I interned as a Network Engineer at Huawei (a telecommunications company) and Teltwine (a network services provider), where I gained practical knowledge of radio frequency systems and mobile network technologies including 2G, 3G, and 4G. I also worked with geospatial and network planning tools such as QGIS and Google Earth Pro.
 
